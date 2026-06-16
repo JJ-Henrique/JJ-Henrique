@@ -1,39 +1,38 @@
+## Olá, meu nome é João Henrique Braga
 
-<h1 align="center" >Olá, meu nome é João Henrique Braga</h1>
-<h3 align="center">Programador iniciante, apaixonado por Jogos e pelo que acontece por trás das telas.</h3>
-
+🎓 Estudante de Análise e Desenvolvimento de Sistemas
+<br>
+💻 Aprendendo e desenvolvendo projetos com Python, JavaScript e tecnologias web
 <br>
 
-<h3 align="center"> 🌱 Atualmente aprendendo **HTML,CSS, JavaScript** 🌱 </h3> <br>
+<h2 align="left">📂 Projetos em Destaque</h2>
 
-<h2 align="center">🤖 Linguagens e Tecnologias 🤖 </h2>
+<ul>
+  <li>🎮 Desenvolvimento de jogo 2D com Python e Pygame</li>
+  <li>📊 Projetos de automação e produtividade</li>
+  <li>🌐 Aplicações web para prática de HTML, CSS e JavaScript</li>
+</ul>
 
-<p align="center">
-  <img 
-      alt="HTML"
-      title="HTML" 
-      width="30px" 
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-  />
-  <img 
-      alt="CSS" 
-      title="CSS"
-      width="30px"  
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-  />
-  <img 
-      alt="JavaScript" 
-      title="JavaScript"
-      width="30px" 
-      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-  />
+
+<h2 align="left">⚙️ Tecnologias e Ferramentas</h2>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
+</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
 </p>
 
-<h3 align="center">Contato:</h3>
-<p align="center">
-<a href="https://www.instagram.com/jarvao/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="http//www.instagram.com/jarvao/" height="30" width="40" />
-<a href="https://www.linkedin.com/in/joão-henrique-schueler-braga-298973142/" target="blank"><img align="center" src="https://as2.ftcdn.net/v2/jpg/05/48/51/53/1000_F_548515332_izhrnn846zEYhqLJZxQK5kxuZDdUVAov.webp" alt="https://www.linkedin.com/in/joão-henrique-schueler-braga-298973142/" height="34" width="35" />
-</a>
-</p>
-<img src="https://repository-images.githubusercontent.com/588181932/e36ec678-7984-4cdd-8e4c-a3932772ff8e">
-# Profile
+  ##
+ 
+<div> 
+  <a href="https://www.instagram.com/jarvao/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
+   <a href = "mailto:jj.henrique.schueler@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+  <a href="https://www.linkedin.com/in/joão-henrique-schueler-braga-298973142/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
+  
+</div>
