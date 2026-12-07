@@ -6,11 +6,8 @@
 ## About Me
 
 I'm a Project Manager and Systems Analysis and Development student working at the intersection of artificial intelligence, software development, and business operations.
-
 My professional experience includes AI project management, data annotation, quality assurance, team coordination, and workflow optimization.
-
 Beyond project management, I develop software solutions and automation tools focused on solving real-world business challenges, improving operational efficiency, and reducing manual processes.
-
 I'm particularly interested in artificial intelligence, software architecture, system integrations, and scalable automation.
 
 ## Professional Focus
@@ -73,11 +70,14 @@ A 2D survival game developed to explore object-oriented programming, modular sof
 ### Development & AI Tools
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge">
-  <img src="https://img.shields.io/static/v1?label=&message=OpenAI%20Codex&color=171717&style=for-the-badge">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" height="28">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="28">
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge" height="28">
+  <img src="https://flat.badgen.net/badge/AI/CODEX/6366F1?scale=1.4">
 </p>
+
+
+
 
 
 
