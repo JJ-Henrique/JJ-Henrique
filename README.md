@@ -74,13 +74,13 @@ A 2D survival game developed to explore object-oriented programming, modular sof
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
-![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-171717?style=for-the-badge&logo=openai&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white)
+![OpenAI Codex](https://img.shields.io/badge/OpenAI%20Codex-171717?style=for-the-badge)
+
+
 
 ## Education
 
-**Systems Analysis and Development**  
-Undergraduate Student
+**Systems Analysis and Development**
 
 ## Currently Exploring
 
